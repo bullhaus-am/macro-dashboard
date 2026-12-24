@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T04:44:18",
+  "generated_at": "2026-12-24T11:48:47",
   "count": 202,
   "records": [
     {
@@ -20536,7 +20536,7 @@
           "sub": {
             "avg_net_acc20": -0.26,
             "pct_accumulating": 30.5,
-            "pct_distributing": 37.1,
+            "pct_distributing": 37.0,
             "m1_filter": "FAIL"
           },
           "checks": {
