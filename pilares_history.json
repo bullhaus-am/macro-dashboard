@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T04:43:44",
+  "generated_at": "2026-12-25T18:50:22",
   "count": 203,
   "records": [
     {
@@ -20634,9 +20634,9 @@
         },
         "volumen": {
           "score": 0.0,
-          "primary": -0.42,
+          "primary": -0.43,
           "sub": {
-            "avg_net_acc20": -0.42,
+            "avg_net_acc20": -0.43,
             "pct_accumulating": 29.2,
             "pct_distributing": 37.7,
             "m1_filter": "FAIL"
